@@ -121,10 +121,3 @@ This project has significant potential in:
 - Research platforms in gait control and biomimicry  
 - Educational robotics for demonstrating advanced locomotion  
 
----
-
-## Team Members
-
-* Jacob Cherian 
-* A Abishek  
-* Abhinav Balakrishnan 
